@@ -1,0 +1,212 @@
+@charset "utf-8";
+
+:root {
+  --color-bg: #f7f5f2;
+  --color-base: #333333;
+  --color-gray-300: #dddddd;
+  --color-gray-600: #666666;
+  --color-white: #ffffff;
+}
+
+/* =======================
+base
+======================= */
+
+body {
+  background: var(--color-bg);
+  color: var(--color-base);
+  font-family:
+    "Zen Maru Gothic",
+    sans-serif;
+}
+
+/* =======================
+header
+======================= */
+
+.header {
+  padding: 24px;
+  text-align: center;
+}
+
+.header__title {
+  font-size: 28px;
+}
+
+/* =======================
+tabs
+======================= */
+
+.tabs {
+  display: flex;
+  background: var(--color-white);
+  border-bottom:
+    1px solid var(--color-gray-300);
+}
+
+.tabs__button {
+  flex: 1;
+  padding: 16px;
+  border: none;
+  background: none;
+  color: var(--color-base);
+  cursor: pointer;
+}
+
+.tabs__button--active {
+  border-bottom:
+    2px solid var(--color-base);
+  font-weight: bold;
+}
+
+/* =======================
+content
+======================= */
+
+.content {
+  display: none;
+  padding: 20px;
+}
+
+.content--active {
+  display: block;
+}
+
+.content__title {
+  font-size: 22px;
+}
+
+/* =======================
+form
+======================= */
+
+.form__input,
+.form__textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border:
+    1px solid var(--color-gray-300);
+  border-radius: 12px;
+  background: var(--color-white);
+}
+
+.form__textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* =======================
+button
+======================= */
+
+.button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background: var(--color-base);
+  color: var(--color-white);
+  cursor: pointer;
+}
+
+/* =======================
+bird-list
+======================= */
+
+.bird-list {
+  display: grid;
+  grid-template-columns:
+    repeat(2, 1fr);
+  gap: 16px;
+  padding: 0;
+}
+
+.bird-list__item {
+  list-style: none;
+  background: var(--color-white);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.bird-list__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.bird-list__name {
+  padding: 12px;
+  text-align: center;
+}
+
+/* =======================
+search-card
+======================= */
+
+.search-card {
+  margin-top: 24px;
+  padding: 16px;
+  background: var(--color-white);
+  border-radius: 16px;
+}
+
+.search-card__image {
+  width: 100%;
+  margin-top: 16px;
+  border-radius: 12px;
+}
+
+/* =======================
+record-card
+======================= */
+
+.record-card {
+  margin-bottom: 16px;
+  padding: 16px;
+  background: var(--color-white);
+  border-radius: 16px;
+  line-height: 1.7;
+}
+
+.record-card__title {
+  margin-bottom: 8px;
+}
+
+.record-card__meta {
+  color: var(--color-gray-600);
+}
+
+/* =======================
+toast
+======================= */
+
+.toast {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 14px 20px;
+  background: var(--color-base);
+  color: var(--color-white);
+  border-radius: 999px;
+  opacity: 0;
+  transition: 0.3s;
+  pointer-events: none;
+}
+
+.toast--show {
+  opacity: 1;
+  bottom: 50px;
+}
+
+/* =======================
+utility
+======================= */
+
+.u-mb-sm {
+  margin-bottom: 12px;
+}
+
+.u-mb-md {
+  margin-bottom: 20px;
+}

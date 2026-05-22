@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Bird Log</title>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Reset CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/ress/dist/ress.min.css"
+  >
+
+  <!-- CSS -->
+  <link
+    rel="stylesheet"
+    href="css/styles.css"
+  >
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+
+    <h1 class="header__title">
+      🐦 Bird Log
+    </h1>
+
+  </header>
+
+  <!-- Tabs -->
+  <nav class="tabs">
+
+    <button
+      class="
+        tabs__button
+        tabs__button--active
+      "
+      data-tab="home"
+    >
+      ホーム
+    </button>
+
+    <button
+      class="tabs__button"
+      data-tab="search"
+    >
+      検索
+    </button>
+
+    <button
+      class="tabs__button"
+      data-tab="record"
+    >
+      記録
+    </button>
+
+  </nav>
+
+  <!-- Home -->
+  <section
+    id="home"
+    class="
+      content
+      content--active
+    "
+  >
+
+    <h2 class="content__title">
+      見た鳥一覧
+    </h2>
+
+    <p
+      id="progress"
+      class="u-mb-sm"
+    ></p>
+
+    <ul
+      id="birdList"
+      class="bird-list"
+    ></ul>
+
+  </section>
+
+  <!-- Search -->
+  <section
+    id="search"
+    class="content"
+  >
+
+    <h2
+      class="
+        content__title
+        u-mb-sm
+      "
+    >
+      鳥検索
+    </h2>
+
+    <input
+      id="searchInput"
+      class="form__input"
+      type="text"
+      placeholder="鳥の名前"
+    >
+
+    <button
+      id="searchBtn"
+      class="button"
+    >
+      検索
+    </button>
+
+    <div id="result"></div>
+
+  </section>
+
+  <!-- Record -->
+  <section
+    id="record"
+    class="content"
+  >
+
+    <h2
+      class="
+        content__title
+        u-mb-sm
+      "
+    >
+      観察記録
+    </h2>
+
+    <input
+      id="birdName"
+      class="form__input"
+      type="text"
+      placeholder="鳥の名前"
+    >
+
+    <input
+      id="place"
+      class="form__input"
+      type="text"
+      placeholder="場所"
+    >
+
+    <input
+      id="date"
+      class="form__input"
+      type="date"
+    >
+
+    <textarea
+      id="memo"
+      class="form__textarea"
+      placeholder="メモ"
+    ></textarea>
+
+    <button
+      id="saveBtn"
+      class="
+        button
+        u-mb-md
+      "
+    >
+      保存
+    </button>
+
+    <div id="recordList"></div>
+
+  </section>
+
+  <!-- Toast -->
+  <div
+    id="toast"
+    class="toast"
+  ></div>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
